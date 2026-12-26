@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+snapshots/
+hits/
+.venv/
+robot_ips.json
+logs/
+chiaki_owned.json

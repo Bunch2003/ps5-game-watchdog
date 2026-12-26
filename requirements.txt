@@ -1,0 +1,6 @@
+opencv-python
+numpy
+mss
+requests
+windows-capture; sys_platform == "win32"
+pycaw; sys_platform == "win32"

@@ -1,0 +1,328 @@
+{
+  "source": "window",
+  "window_title_starts_with": "chiaki-ng",
+  "capture_method": "auto",
+  "video_aspect": 1.7778,
+  "reconnect_on_bad_video_s": 4,
+  "reconnect_on_dark_video_s": 15,
+  "capture_card_index": 1,
+  "frame_width": 1280,
+  "fps": 20,
+  "autoconnect": {
+    "enabled": true,
+    "status_url": "http://monstrix.local/status",
+    "chiaki_exe": "C:\\Program Files\\chiaki-ng\\chiaki.exe",
+    "profile": "Watchdog",
+    "console_nickname": "YOUR-PS5-NAME",
+    "console_host": "192.168.1.XXX",
+    "passcode": "",
+    "extra_args": [],
+    "check_every_s": 10,
+    "wait_after_sign_in_s": 15,
+    "retry_after_s": 10,
+    "retry_when_refused_s": 60,
+    "close_after_offline_s": 0,
+    "hide_window": true,
+    "mute": true
+  },
+  "games": {
+    "fortnite": {
+      "name": "Fortnite",
+      "match": [
+        "Fortnite"
+      ],
+      "events": [
+        {
+          "name": "kill",
+          "type": "counter",
+          "template": "templates/fortnite_elims_icon.png",
+          "zero_template": "templates/fortnite_elims_zero.png",
+          "roi": [
+            0.7344,
+            0.0,
+            0.1562,
+            0.1528
+          ],
+          "threshold": 0.7,
+          "hold_s": 0.4,
+          "cooldown_s": 1,
+          "urls": [
+            "http://monstrix.local/play?k=7"
+          ],
+          "method": "GET",
+          "confirm_template": "templates/fortnite_elimination.png",
+          "confirm_roi": [
+            0.3125,
+            0.6111,
+            0.375,
+            0.2778
+          ],
+          "confirm_window_s": 2.0,
+          "confirm_lookback_s": 8.0
+        },
+        {
+          "name": "knock",
+          "template": "templates/fortnite_knocked.png",
+          "roi": [
+            0.3125,
+            0.6111,
+            0.375,
+            0.2778
+          ],
+          "threshold": 0.7,
+          "cooldown_s": 2,
+          "urls": [
+            "http://monstrix.local/play?k=4"
+          ],
+          "method": "GET"
+        },
+        {
+          "name": "damage_shield",
+          "type": "bar",
+          "template": "templates/fortnite_shield_icon.png",
+          "roi": [
+            0.0125,
+            0.8708,
+            0.0312,
+            0.0528
+          ],
+          "box": [
+            0.0344,
+            0.8889,
+            0.2141,
+            0.9028
+          ],
+          "colour": "blue",
+          "direction": "down",
+          "group": "damage",
+          "cooldown_s": 2,
+          "urls": [
+            "http://monstrix.local/play?k=6"
+          ],
+          "method": "GET"
+        },
+        {
+          "name": "damage_health",
+          "type": "bar",
+          "template": "templates/fortnite_health_icon.png",
+          "roi": [
+            0.0125,
+            0.9028,
+            0.0312,
+            0.0528
+          ],
+          "box": [
+            0.0344,
+            0.9181,
+            0.2141,
+            0.9403
+          ],
+          "colour": "green",
+          "direction": "down",
+          "group": "damage",
+          "cooldown_s": 2,
+          "urls": [
+            "http://monstrix.local/play?k=6"
+          ],
+          "method": "GET"
+        },
+        {
+          "name": "heal_shield",
+          "type": "bar",
+          "template": "templates/fortnite_shield_icon.png",
+          "roi": [
+            0.0125,
+            0.8708,
+            0.0312,
+            0.0528
+          ],
+          "box": [
+            0.0344,
+            0.8889,
+            0.2141,
+            0.9028
+          ],
+          "colour": "blue",
+          "direction": "up",
+          "cooldown_s": 6,
+          "urls": [
+            "http://monstrix.local/play?k=P"
+          ],
+          "method": "GET"
+        },
+        {
+          "name": "heal_health",
+          "type": "bar",
+          "template": "templates/fortnite_health_icon.png",
+          "roi": [
+            0.0125,
+            0.9028,
+            0.0312,
+            0.0528
+          ],
+          "box": [
+            0.0344,
+            0.9181,
+            0.2141,
+            0.9403
+          ],
+          "colour": "green",
+          "direction": "up",
+          "cooldown_s": 6,
+          "urls": [
+            "http://monstrix.local/play?k=%2B"
+          ],
+          "method": "GET"
+        },
+        {
+          "name": "loss",
+          "template": "templates/fortnite_you_placed.png",
+          "roi": [
+            0.2812,
+            0.0556,
+            0.4375,
+            0.2778
+          ],
+          "threshold": 0.7,
+          "cooldown_s": 60,
+          "urls": [
+            "http://monstrix.local/play?k=G"
+          ],
+          "method": "GET"
+        }
+      ]
+    },
+    "marvel_rivals": {
+      "name": "Marvel Rivals",
+      "match": [
+        "Marvel Rivals"
+      ],
+      "events": [
+        {
+          "name": "kill",
+          "templates": [
+            "templates/marvel_rivals/ko.png"
+          ],
+          "roi": [
+            0.7969,
+            0.3611,
+            0.2031,
+            0.2222
+          ],
+          "threshold": 0.75,
+          "cooldown_s": 1,
+          "urls": [
+            "http://monstrix.local/play?k=7"
+          ],
+          "method": "GET"
+        },
+        {
+          "name": "multikill",
+          "templates": [
+            "templates/marvel_rivals/double.png",
+            "templates/marvel_rivals/triple.png",
+            "templates/marvel_rivals/quad.png",
+            "templates/marvel_rivals/penta.png",
+            "templates/marvel_rivals/hexa.png"
+          ],
+          "roi": [
+            0.7969,
+            0.3611,
+            0.2031,
+            0.2222
+          ],
+          "threshold": 0.75,
+          "cooldown_s": 1,
+          "urls": [
+            "http://monstrix.local/play?k=Y"
+          ],
+          "method": "GET"
+        },
+        {
+          "name": "death",
+          "template": "templates/marvel_rivals/spectating.png",
+          "roi": [
+            0.0,
+            0.0278,
+            0.3281,
+            0.1528
+          ],
+          "threshold": 0.7,
+          "cooldown_s": 3,
+          "urls": [
+            "http://monstrix.local/play?k=G"
+          ],
+          "method": "GET"
+        },
+        {
+          "name": "ult_ready",
+          "type": "state",
+          "states": {
+            "charging": {
+              "template": "templates/marvel_rivals/ult_percent.png",
+              "roi": [
+                0.9336,
+                0.8681,
+                0.043,
+                0.0694
+              ],
+              "threshold": 0.75
+            },
+            "ready": {
+              "colour": "yellow",
+              "box": [
+                0.918,
+                0.8861,
+                0.9594,
+                0.9417
+              ],
+              "min_fraction": 0.3
+            }
+          },
+          "from": "charging",
+          "to": "ready",
+          "hold_s": 0.2,
+          "cooldown_s": 2,
+          "urls": [
+            "http://monstrix.local/play?k=U"
+          ],
+          "method": "GET"
+        },
+        {
+          "name": "ult_used",
+          "type": "state",
+          "states": {
+            "charging": {
+              "template": "templates/marvel_rivals/ult_percent.png",
+              "roi": [
+                0.9336,
+                0.8681,
+                0.043,
+                0.0694
+              ],
+              "threshold": 0.75
+            },
+            "ready": {
+              "colour": "yellow",
+              "box": [
+                0.918,
+                0.8861,
+                0.9594,
+                0.9417
+              ],
+              "min_fraction": 0.3
+            }
+          },
+          "from": "ready",
+          "to": "charging",
+          "hold_s": 0.2,
+          "cooldown_s": 2,
+          "urls": [
+            "http://monstrix.local/play?k=M"
+          ],
+          "method": "GET"
+        }
+      ]
+    }
+  }
+}
